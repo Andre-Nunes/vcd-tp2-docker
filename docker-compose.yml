@@ -1,0 +1,41 @@
+services:
+  iperf-server:
+    image: notnene/vcd-tp2-bench:latest
+    entrypoint: ["iperf3", "-s"]
+    networks:
+      - bench-net
+
+  bench-limited:
+    image: notnene/vcd-tp2-bench:latest
+    cpus: 2.0
+    mem_limit: 2048m
+    environment:
+      - ENV_NAME=docker_local_2cpu_2gb
+      - IPERF_HOST=iperf-server
+    volumes:
+      - fio-vol:/data
+      - ./results:/results
+    depends_on:
+      - iperf-server
+    networks:
+      - bench-net
+
+  bench-unlimited:
+    image: notnene/vcd-tp2-bench:latest
+    environment:
+      - ENV_NAME=docker_local_unlimited
+      - IPERF_HOST=iperf-server
+    volumes:
+      - fio-vol:/data
+      - ./results:/results
+    depends_on:
+      - iperf-server
+    networks:
+      - bench-net
+
+volumes:
+  fio-vol:
+
+networks:
+  bench-net:
+    driver: bridge
