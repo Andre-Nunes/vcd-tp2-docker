@@ -1,0 +1,9 @@
+Date: 2026-11-27T11:28:48+00:00
+Kernel: Linux adafc667f768 6.6.87.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
+CPUs: 16
+Sysbench: sysbench 1.0.20
+FIO: fio-3.36
+iPerf3: iperf 3.16 (cJSON 1.7.15)
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       728Mi       6.7Gi       3.8Mi       427Mi       7.0Gi
+Swap:          2.0Gi          0B       2.0Gi
