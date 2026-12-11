@@ -1,0 +1,9 @@
+Date: 2026-12-11T09:39:46+00:00
+Kernel: Linux SandboxHost-639325787567771362 6.1.158.2-microsoft-standard #1 SMP Tue Nov 25 00:36:57 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
+CPUs: 3
+Sysbench: sysbench 1.0.20
+FIO: fio-3.36
+iPerf3: iperf 3.16 (cJSON 1.7.15)
+               total        used        free      shared  buff/cache   available
+Mem:           2.4Gi       199Mi       2.3Gi       112Ki        77Mi       2.2Gi
+Swap:             0B          0B          0B
